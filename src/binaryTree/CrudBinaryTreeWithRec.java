@@ -3,6 +3,7 @@ package binaryTree;
 class Node {
 	int key;
 	Node left, right;
+	Node next;
 
 	public Node(int item) {
 		this.key = item;
